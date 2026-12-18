@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhageMatch: interactive diagrams</title>
+<style>
+  :root { --ink:#16130f; --paper:#f3ead8; --red:#d6381f; --mus:#e8a317; --grey:#5b544a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.5 Georgia, "Times New Roman", serif; }
+  header { background:var(--ink); color:var(--paper); padding:28px 22px 22px; border-bottom:8px solid var(--mus); }
+  header small { display:block; letter-spacing:.14em; font:600 12px Arial, sans-serif; color:var(--mus); margin-bottom:8px; }
+  h1 { margin:0; font-size:40px; line-height:1.05; }
+  h1 span { color:var(--mus); }
+  header p { margin:10px 0 0; font:15px/1.4 Arial, sans-serif; color:#d9cfba; max-width:34em; }
+  main { max-width:760px; margin:0 auto; padding:22px; }
+  .card { display:block; text-decoration:none; color:inherit; background:#fff8e8; border:3px solid var(--ink); padding:18px 18px 16px; margin:0 0 16px; box-shadow:6px 6px 0 var(--red); }
+  .card:active { transform: translate(2px,2px); box-shadow:4px 4px 0 var(--red); }
+  .card b { display:block; font-size:22px; margin-bottom:4px; }
+  .card span { font:15px/1.4 Arial, sans-serif; color:var(--grey); }
+  .card em { display:inline-block; margin-top:10px; font:700 13px Arial, sans-serif; letter-spacing:.08em; color:var(--red); font-style:normal; }
+  .note { font:14px/1.5 Arial, sans-serif; color:var(--grey); border-left:5px solid var(--mus); padding:2px 0 2px 12px; margin:22px 0; }
+  footer { font:13px/1.5 Arial, sans-serif; color:var(--grey); padding:0 22px 30px; max-width:760px; margin:0 auto; }
+</style>
+</head>
+<body>
+<header>
+  <small>CSE INNOVATION TRACK · BRAC UNIVERSITY · 19 DECEMBER 2026</small>
+  <h1>Phage<span>Match</span></h1>
+  <p>A graph-based machine learning framework that predicts which phages infect which bacteria, to speed up phage therapy against drug-resistant <i>Klebsiella pneumoniae</i>.</p>
+</header>
+<main>
+  <a class="card" href="workflow.html">
+    <b>1. The workflow</b>
+    <span>Follow one patient isolate from sequencing to a short list of phages to test in the lab. Includes the confidence check and the fallback path.</span><br>
+    <em>OPEN INTERACTIVE DIAGRAM →</em>
+  </a>
+  <a class="card" href="dataflow.html">
+    <b>2. The data flow</b>
+    <span>See how public data becomes a feature table and a trained model, and how a new genome travels through the same steps to get a ranked phage list.</span><br>
+    <em>OPEN INTERACTIVE DIAGRAM →</em>
+  </a>
+  <a class="card" href="cocktail.html">
+    <b>3. Cocktail design</b>
+    <span>Watch the greedy set-cover loop pick the fewest phages that cover the most strains, round by round.</span><br>
+    <em>OPEN INTERACTIVE DIAGRAM →</em>
+  </a>
+  <p class="note">Tip: tap any box in a diagram to see what it does. Pinch or use the zoom buttons to enlarge on a phone. Landscape works best.</p>
+  <p class="note"><b>Project stage: proposal and design.</b> These diagrams show how PhageMatch is planned to work. No PhageMatch accuracy results exist yet; any figures on the poster come from published studies. It is a screening aid, and laboratory verification is required before any clinical use.</p>
+</main>
+<footer>
+  Samara Shahjeen Huq (23301214) · Ariful Islam Naeem (24141141)<br>
+  Department of Computer Science and Engineering, BRAC University
+</footer>
+</body>
+</html>
